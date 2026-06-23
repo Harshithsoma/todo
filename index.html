@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shared Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Shared Todo App</h1>
+      <p>Add tasks, move them to In Progress or Done, and share the same list with everyone.</p>
+    </section>
+
+    <form id="todoForm" class="todo-form">
+      <input id="todoInput" type="text" placeholder="Enter a new todo" autocomplete="off" required />
+      <button type="submit">Add Todo</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <section class="boards">
+      <div class="column">
+        <h2>To Do</h2>
+        <div id="todoList" class="task-list"></div>
+      </div>
+      <div class="column">
+        <h2>In Progress</h2>
+        <div id="progressList" class="task-list"></div>
+      </div>
+      <div class="column">
+        <h2>Done</h2>
+        <div id="doneList" class="task-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+.hero p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  background: white;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 14px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.todo-form button,
+.task button,
+.task select {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.todo-form button {
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.message {
+  min-height: 22px;
+  text-align: center;
+  color: #dc2626;
+}
+
+.boards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.column {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  min-height: 320px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.column h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.task-title {
+  margin: 0 0 12px;
+  font-weight: bold;
+  word-break: break-word;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.task select {
+  flex: 1;
+  background: white;
+  border: 1px solid #d1d5db;
+}
+
+.task button {
+  background: #ef4444;
+  color: white;
+}
+
+.empty {
+  color: #9ca3af;
+  text-align: center;
+  padding: 24px 4px;
+}
+
+@media (max-width: 800px) {
+  .boards {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+}
